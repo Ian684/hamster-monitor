@@ -1,0 +1,3 @@
+﻿本作品以 Raspberry Pi 5、YOLO11n 與感測器建立本地倉鼠行為監測系統，整合行為推估、區域紀錄、環境控制及通知。同一籠舍63張未參與訓練的照片測得身體 F1 100%、頭部 F1 87.1%，單次推論108 ms；以153段標註影片評估飲水、進食及跑滾輪行為。
+
+Hamster Home uses edge AI and IoT to track hamsters, estimate behavior, monitor climate and send alerts. On 63 non-training images from one enclosure, body/head F1 reached 100%/87.1%, with 108 ms inference. Behavior recognition was evaluated on 153 annotated clips.
