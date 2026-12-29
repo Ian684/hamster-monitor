@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software or design in research or projects, please cite it as below."
+title: "hamster-monitor: Raspberry Pi 5 + YOLO11n Edge AI Behavior Monitor"
+authors:
+  - alias: Ian684
+    name: "ian ka"
+version: "dataset-v1"
+date-released: 2026-12-29
+repository-code: "https://github.com/Ian684/hamster-monitor"
+keywords:
+  - edge-ai
+  - yolo11
+  - raspberry-pi
+  - computer-vision
+  - python
