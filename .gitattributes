@@ -1,2 +1,2 @@
 * text=auto eol=lf
-templates/*.html linguist-detectable=false
+templates/** linguist-vendored
